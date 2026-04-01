@@ -1,0 +1,5 @@
+{
+  "name": "Debt Pro",
+  "description": "A premium, mobile-first PWA for managing personal debts with a Native Android App feel.",
+  "requestFramePermissions": []
+}
